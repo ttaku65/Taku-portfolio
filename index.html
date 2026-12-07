@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5eee7" />
+  <meta name="description" content="Taku Jakarasi — Application Support and Technical Operations professional." />
+  <title>Taku Jakarasi | Application Support & Technical Operations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main>
+    <!-- 01 / INTRODUCTION -->
+    <section class="screen intro active" id="intro" aria-label="Introduction">
+      <div class="intro-top"><div class="monogram">TJ</div><span class="top-rule"></span><span class="intro-index">PERSONAL PORTFOLIO</span></div>
+      <div class="intro-copy">
+        <p class="eyebrow" id="introEyebrow"></p>
+        <h1 class="intro-name" id="introName"></h1>
+        <div class="gold-rule"></div>
+        <p class="intro-role">Application Support &amp;<br class="desktop-break"> Technical Operations Professional.</p>
+        <button class="primary-cta intro-cta" id="enterButton" type="button" disabled>
+          <span>EXPLORE PORTFOLIO</span><span class="cta-arrow">↗</span>
+        </button>
+      </div>
+      <div class="intro-portrait-wrap"><div class="portrait-arc"></div><img class="intro-portrait" src="assets/taku-intro.jpeg" alt="Portrait of Taku" /></div>
+      <div class="silk silk-one"></div><div class="silk silk-two"></div>
+      <div class="intro-footer">SYSTEMS <i>•</i> APPLICATIONS <i>•</i> OPERATIONS</div>
+      <div class="intro-progress"><span id="introProgress"></span></div>
+    </section>
+
+    <!-- SITE NAV -->
+    <header class="site-header" id="siteHeader" aria-label="Main navigation">
+      <a class="brand" href="#home" data-page="home"><span class="brand-mark">TJ</span><span class="brand-name">TAKU</span></a>
+      <nav class="main-nav">
+        <button class="nav-link active" data-page="home">Home</button>
+        <button class="nav-link" data-page="about">About</button>
+        <button class="nav-link" data-page="skills">Skills</button>
+        <button class="nav-link" data-page="projects">Projects</button>
+        <button class="nav-link" data-page="experience">Experience</button>
+      </nav>
+      <button class="nav-contact" data-page="contact">Contact <span>↗</span></button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+    </header>
+
+    <!-- 02 / HOME -->
+    <section class="screen page home" id="home" aria-label="Home">
+      <div class="home-layout">
+        <div class="home-main">
+          <p class="eyebrow">APPLICATIONS · SYSTEMS · SUPPORT</p>
+          <h2 class="home-title">Systems.<br>Support.<br><em>Solutions.</em></h2>
+          <div class="home-summary"><span class="vertical-rule"></span><div><p>APPLICATION SUPPORT &amp;<br>TECHNICAL OPERATIONS</p><button class="round-link" data-page="about" aria-label="Read about Taku">↗</button></div></div>
+          <div class="focus-grid">
+            <button class="focus-card" data-page="skills"><span class="line-icon">▣</span><span>Application<br>Support</span></button>
+            <button class="focus-card" data-page="skills"><span class="line-icon">▤</span><span>SQL &amp;<br>Data</span></button>
+            <button class="focus-card" data-page="skills"><span class="line-icon">◇</span><span>IT<br>Operations</span></button>
+            <button class="focus-card" data-page="skills"><span class="line-icon">☁</span><span>SaaS<br>Support</span></button>
+          </div>
+        </div>
+        <div class="home-portrait"><div class="home-portrait-frame"><img src="assets/taku-intro.jpeg" alt="Taku portrait" /></div><span class="portrait-caption">TECHNOLOGY · PEOPLE · PROCESS</span></div>
+      </div>
+      <div class="home-shortcuts">
+        <button class="shortcut featured" data-page="about"><span>↗</span>About Me</button>
+        <button class="shortcut" data-page="skills"><span>⌘</span>Skills</button>
+        <button class="shortcut" data-page="projects"><span>▱</span>Projects</button>
+        <button class="shortcut" data-page="experience"><span>▣</span>Experience</button>
+      </div>
+      <div class="page-number">02 <span>—</span> HOME</div>
+    </section>
+
+    <!-- 03 / ABOUT -->
+    <section class="screen page" id="about" aria-label="About me">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Beyond the <em>technology.</em></h2></div>
+      <div class="about-layout">
+        <div class="about-photo"><img src="assets/taku-about.png" alt="Taku in a professional black blazer"/><span class="photo-stamp">TJ · PROFILE</span></div>
+        <div class="about-copy">
+          <p class="about-lead">I'm Taku Jakarasi — a Computer Science graduate building a career around application support, technical operations and business technology.</p>
+          <div class="about-facts">
+            <div><span class="fact-number">01</span><div><b>EDUCATION</b><p>Computer Science · WSEI University</p></div></div>
+            <div><span class="fact-number">02</span><div><b>BACKGROUND</b><p>IT support · Travel technology · Amadeus</p></div></div>
+            <div><span class="fact-number">03</span><div><b>FOCUS</b><p>Reliable systems · User support · Solutions</p></div></div>
+          </div>
+          <button class="text-link" data-page="skills">EXPLORE MY SKILLS <span>↗</span></button>
+        </div>
+      </div>
+      <div class="page-number">03 <span>—</span> ABOUT</div>
+    </section>
+
+    <!-- 04 / SKILLS -->
+    <section class="screen page" id="skills" aria-label="Technical skills">
+      <div class="section-heading centered"><p class="eyebrow">TOOLS &amp; CAPABILITIES</p><h2>Technical <em>skills.</em></h2><p class="section-note">A growing toolkit for supporting software, systems and users.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-icon">⌘</span><h3>IT Support</h3><p>Incident handling · User support · Troubleshooting</p></article>
+        <article class="skill-card"><span class="skill-icon">▤</span><h3>SQL &amp; Databases</h3><p>Queries · Data checks · Relational concepts</p></article>
+        <article class="skill-card"><span class="skill-icon">⌁</span><h3>APIs</h3><p>REST fundamentals · Postman · HTTP responses</p></article>
+        <article class="skill-card"><span class="skill-icon">◇</span><h3>IT Operations</h3><p>Ticket workflows · Documentation · Escalation</p></article>
+        <article class="skill-card"><span class="skill-icon">▣</span><h3>Systems</h3><p>Windows · Networking fundamentals · Applications</p></article>
+        <article class="skill-card"><span class="skill-icon">☁</span><h3>Tools &amp; Collaboration</h3><p>Amadeus · GitHub · Microsoft Office</p></article>
+      </div>
+      <p class="skills-footnote">Skills shown here are a working draft. We'll adjust the list to match your actual hands-on experience before publishing.</p>
+      <div class="page-number">04 <span>—</span> SKILLS</div>
+    </section>
+
+    <!-- 05 / PROJECTS -->
+    <section class="screen page" id="projects" aria-label="Projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects &amp; <em>case studies.</em></h2><p class="section-note">Practical demonstrations in progress.</p></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-art art-one"><span>01</span><div class="mini-window"><i></i><i></i><i></i><b>INCIDENT OVERVIEW</b><div class="mini-bars"><u></u><u></u><u></u></div></div></div><div class="project-info"><div><h3>SaaS Incident Management</h3><p>Incident triage · Root cause analysis</p></div><span class="project-status">PLANNED</span></div></article>
+        <article class="project-card"><div class="project-art art-two"><span>02</span><div class="code-window"><b>SELECT</b> customer_id<br><b>FROM</b> transactions<br><b>WHERE</b> status = 'review';</div></div><div class="project-info"><div><h3>SQL Database Investigation</h3><p>Queries · Data quality · Findings</p></div><span class="project-status">PLANNED</span></div></article>
+        <article class="project-card"><div class="project-art art-three"><span>03</span><div class="api-window"><b>GET</b> /api/customer<br><strong>200 OK</strong><small>Response received</small></div></div><div class="project-info"><div><h3>REST API Testing</h3><p>Postman · HTTP · Troubleshooting</p></div><span class="project-status">PLANNED</span></div></article>
+        <article class="project-card"><div class="project-art art-four"><span>04</span><div class="ticket-window"><b>SUPPORT QUEUE</b><p>● High priority</p><p>● In progress</p><p>○ Resolved</p></div></div><div class="project-info"><div><h3>IT Service Desk Simulation</h3><p>Ticketing · Prioritisation · SLA</p></div><span class="project-status">PLANNED</span></div></article>
+        <article class="project-card"><div class="project-art art-five"><span>05</span><div class="monitor-window"><b>SYSTEM HEALTH</b><div class="metric"><i></i><i></i><i></i></div><small>Uptime · Performance · Alerts</small></div></div><div class="project-info"><div><h3>IT Operations Dashboard</h3><p>Monitoring · Metrics · Reporting</p></div><span class="project-status">PLANNED</span></div></article>
+        <article class="project-card"><div class="project-art art-six"><span>06</span><div class="support-window"><b>CUSTOMER CASE</b><p>Login issue</p><p>Payment query</p><small>Case resolution workflow</small></div></div><div class="project-info"><div><h3>SaaS Customer Support Case</h3><p>Investigation · Communication · Resolution</p></div><span class="project-status">PLANNED</span></div></article>
+      </div>
+      <div class="page-number">05 <span>—</span> PROJECTS</div>
+    </section>
+
+    <!-- 06 / EXPERIENCE -->
+    <section class="screen page" id="experience" aria-label="Experience">
+      <div class="section-heading"><p class="eyebrow">MY PROFESSIONAL JOURNEY</p><h2>Experience &amp; <em>background.</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-card"><p class="eyebrow">TRAVEL TECHNOLOGY</p><h3>Amex GBT</h3><p>Travel operations and support experience in a technology-enabled environment.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-card"><p class="eyebrow">IT SUPPORT</p><h3>Travel Agency</h3><p>IT support exposure and work with Amadeus booking tools.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-card"><p class="eyebrow">EDUCATION</p><h3>Computer Science · WSEI University</h3><p>Academic foundation in computing, programming and information systems.</p></div></article>
+      </div>
+      <p class="skills-footnote">We'll add accurate job titles, dates and responsibilities after checking your CV.</p>
+      <div class="page-number">06 <span>—</span> EXPERIENCE</div>
+    </section>
+
+    <!-- 07 / RESUME -->
+    <section class="screen page resume-page" id="resume" aria-label="Resume">
+      <div class="resume-copy"><p class="eyebrow">A CLOSER LOOK</p><h2>My <em>resume.</em></h2><p>A concise overview of my experience, technical skills and education.</p><div class="resume-placeholder"><span class="document-icon">▤</span><div><b>TAKU JAKARASI</b><small>Professional CV · PDF</small></div><span class="document-corner">TJ</span></div><p class="skills-footnote">Your approved CV PDF will be connected here before launch.</p><button class="primary-cta muted-cta" type="button" disabled>CV TO BE ADDED <span class="cta-arrow">↓</span></button></div>
+      <div class="resume-stack"><div class="resume-sheet sheet-back"></div><div class="resume-sheet sheet-front"><div class="sheet-monogram">TJ</div><b>TAKU JAKARASI</b><small>APPLICATION SUPPORT &amp; TECHNICAL OPERATIONS</small><hr><i></i><i></i><i></i><i></i><i></i><div class="sheet-bottom">CURRICULUM VITAE</div></div></div>
+      <div class="page-number">07 <span>—</span> RESUME</div>
+    </section>
+
+    <!-- 08 / CONTACT -->
+    <section class="screen page contact-page" id="contact" aria-label="Contact">
+      <div class="contact-copy"><p class="eyebrow">LET'S CONNECT</p><h2>Open to the <em>next opportunity.</em></h2><p>Application Support · Technical Support · IT Operations</p><div class="contact-note"><span>✦</span> Based in Poland · Open to remote opportunities</div><div class="contact-details"><p><small>EMAIL</small><b>To be added</b></p><p><small>LINKEDIN</small><b>Profile link to be added</b></p></div></div>
+      <form class="contact-form" id="contactForm"><label>Your name<input name="name" placeholder="Name" required></label><label>Email address<input name="email" type="email" placeholder="Email" required></label><label>Message<textarea name="message" placeholder="How can we connect?" rows="4" required></textarea></label><button class="primary-cta" type="submit">PREPARE MESSAGE <span class="cta-arrow">↗</span></button><p class="form-hint" id="formHint">Contact details will be connected before launch.</p></form>
+      <div class="page-number">08 <span>—</span> CONTACT</div>
+    </section>
+  </main>
+
+  <div class="mobile-nav-panel" id="mobileNavPanel">
+    <button data-page="home">Home</button><button data-page="about">About</button><button data-page="skills">Skills</button><button data-page="projects">Projects</button><button data-page="experience">Experience</button><button data-page="resume">Resume</button><button data-page="contact">Contact</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
